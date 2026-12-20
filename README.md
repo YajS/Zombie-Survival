@@ -13,7 +13,7 @@ Nothing to install. Use a PC with a keyboard; Chrome, Edge, or Firefox work best
 Play offline:
 1. Click the green **Code** button on this page → **Download ZIP**.
 2. Unzip the folder.
-3. Double-click **`Jungle_strike.html`**. It opens in your browser and runs right away.
+3. Double-click **`zombie_survival_stage_1.html`**. It opens in your browser and runs right away.
 
 ## Gameplay
 
