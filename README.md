@@ -24,6 +24,14 @@ Play offline:
 - Monitor health, weapon/ammo, kills, and mission progress in the HUD.
 - Enjoy original canvas-drawn scenery, characters, particles, and sound effects generated with the Web Audio API; no external game assets or libraries are required.
 
+## Screenshots
+
+![Zombie-Survival screenshot 1](Assets/Screenshot 2026-12-20 212342.png)
+
+![Zombie-Survival screenshot 2](Assets/Screenshot 2026-12-20 212410.png)
+
+![Zombie-Survival screenshot 3](Assets/Screenshot 2026-12-20 212534.png)
+
 ## Controls
 
 | Action | Controls |
