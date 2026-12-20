@@ -26,11 +26,11 @@ Play offline:
 
 ## Screenshots
 
-![Zombie-Survival screenshot 1](Assets/Screenshot 2026-12-20 212342.png)
+![Zombie-Survival screenshot 1](Assets/Screenshot%202026-12-20%20212342.png)
 
-![Zombie-Survival screenshot 2](Assets/Screenshot 2026-12-20 212410.png)
+![Zombie-Survival screenshot 2](Assets/Screenshot%202026-12-20%20212410.png)
 
-![Zombie-Survival screenshot 3](Assets/Screenshot 2026-12-20 212534.png)
+![Zombie-Survival screenshot 3](Assets/Screenshot%202026-12-20%20212534.png)
 
 ## Controls
 
