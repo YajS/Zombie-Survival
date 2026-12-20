@@ -2,7 +2,18 @@
 
 A single-file, side-scrolling 2D survival game built with HTML5 Canvas and JavaScript. Fight through a moonlit jungle, scavenge weapons and supplies, and reach the safe house before the horde overwhelms you.
 
-> **Repository status:** The game was provided as an inline attachment, but the HTML file was not available as a downloadable file to add here. This repository currently contains the README only. Add the game as `zombie_survival_stage_1.html` to make it playable from the repository.
+## ▶️ How to Play
+
+### Option 1: Play online (easiest)
+**[Click here to play Zombie-Survival in your browser](https://htmlpreview.github.io/?https://github.com/YajS/Zombie-Survival/blob/main/zombie_survival_stage_1.html)**
+
+Nothing to install. Use a PC with a keyboard; Chrome, Edge, or Firefox work best.
+
+### Option 2: 
+Play offline:
+1. Click the green **Code** button on this page → **Download ZIP**.
+2. Unzip the folder.
+3. Double-click **`Jungle_strike.html`**. It opens in your browser and runs right away.
 
 ## Gameplay
 
