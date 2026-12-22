@@ -1,4 +1,4 @@
-# Zombie Survival — Stage 1: The Jungle
+# Zombie Survival game — Stage 1: The Jungle
 
 A single-file, side-scrolling 2D survival game built with HTML5 Canvas and JavaScript. Fight through a moonlit jungle, scavenge weapons and supplies, and reach the safe house before the horde overwhelms you.
 
