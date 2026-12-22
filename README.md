@@ -5,7 +5,7 @@ A single-file, side-scrolling 2D survival game built with HTML5 Canvas and JavaS
 ## ▶️ How to Play
 
 ### Option 1: Play online (easiest)
-**[Click here to play Zombie-Survival in your browser](https://htmlpreview.github.io/?https://github.com/YajS/Zombie-Survival/blob/main/zombie_survival_stage_1.html)**
+**[Click here to play Zombie-Survival-game in your browser](https://htmlpreview.github.io/?https://github.com/YajS/Zombie-Survival/blob/main/zombie_survival_stage_1.html)**
 
 Nothing to install. Use a PC with a keyboard; Chrome, Edge, or Firefox work best.
 
